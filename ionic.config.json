@@ -1,0 +1,7 @@
+{
+  "name": "ColegioSistema",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
